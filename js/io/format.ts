@@ -222,14 +222,30 @@ export interface FormatFeatures {
 	 * Enables display mode
 	 */
 	display_mode: boolean
-	/**
-	 * Emaböes animation mode
-	 */
-	animation_mode: boolean
-	/**
-	 * Enables pose mode
-	 */
-	pose_mode: boolean
+        /**
+         * Emaböes animation mode
+         */
+        animation_mode: boolean
+        /**
+         * Enable the experimental low-poly terrain sculpting mode
+         */
+        terrain_mode: boolean
+        /**
+         * Enable the experimental low-poly character authoring workspace
+         */
+        character_mode: boolean
+        /**
+         * Enable the experimental low-poly item crafting workspace
+         */
+        item_mode: boolean
+        /**
+         * Enable the experimental low-poly scene layout workspace
+         */
+        scene_mode: boolean
+        /**
+         * Enables pose mode
+         */
+        pose_mode: boolean
 	/**
 	 * Enables animation controllers
 	 */
@@ -650,6 +666,10 @@ new Property(ModelFormat, 'boolean', 'paint_mode', {default: true});
 new Property(ModelFormat, 'boolean', 'pose_mode');
 new Property(ModelFormat, 'boolean', 'display_mode');
 new Property(ModelFormat, 'boolean', 'animation_mode');
+new Property(ModelFormat, 'boolean', 'terrain_mode');
+new Property(ModelFormat, 'boolean', 'character_mode');
+new Property(ModelFormat, 'boolean', 'item_mode');
+new Property(ModelFormat, 'boolean', 'scene_mode');
 new Property(ModelFormat, 'boolean', 'texture_folder');
 new Property(ModelFormat, 'boolean', 'pbr');
 new Property(ModelFormat, 'enum', 'euler_order', {default: 'ZYX'});
