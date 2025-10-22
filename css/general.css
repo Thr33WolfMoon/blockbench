@@ -904,13 +904,42 @@
 	body.theme_borders #status_bar {
 		border-top: 1px solid var(--color-border);
 	}
-	body.theme_borders .contextMenu li.menu_separator {
-		background-color: var(--color-border);
-		height: 1px;
-		padding: 0;
-		opacity: 1;
-	}
-	body.theme_borders #animation_controllers_wrapper .controller_state {
-		border-color: var(--color-border);
-	}
+        body.theme_borders .contextMenu li.menu_separator {
+                background-color: var(--color-border);
+                height: 1px;
+                padding: 0;
+                opacity: 1;
+        }
+        body.theme_borders #animation_controllers_wrapper .controller_state {
+                border-color: var(--color-border);
+        }
+        .mode_placeholder {
+                align-items: center;
+                color: var(--color-subtle_text);
+                display: flex;
+                height: 100%;
+                justify-content: center;
+                padding: 48px 24px;
+                text-align: center;
+                width: 100%;
+        }
+        .mode_placeholder__content {
+                max-width: 560px;
+        }
+        .mode_placeholder__content h1 {
+                color: var(--color-light);
+                font-size: 2em;
+                font-weight: 600;
+                margin-bottom: 12px;
+        }
+        .mode_placeholder__content p {
+                font-size: 1.05em;
+                line-height: 1.6em;
+                margin: 0 0 12px;
+        }
+        .mode_placeholder__hint {
+                color: var(--color-accent);
+                font-size: 0.95em;
+                margin-top: 16px;
+        }
 }
